@@ -26,3 +26,46 @@ To upload a new firmware:
 4. Press upload, and in ~15 seconds the new firmware is flashed
 
 ## 4. Configuration
+The initial version of the CO2Monitor will be configured only via Serial Port (and in the future the Non-Wifi versions as well). As of now - the only way to connect to the device is using some Serial Communication tool.
+This either [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html), or the [Arduino IDE](https://www.arduino.cc/en/Main/Software).
+For both tools - the Baud Rate should be 9600. For Arduino IDE - you can find the Serial Monitor under: Tools -> Serial Monitor.
+Once you connect to the device-  it will restart and display the following text
+`Starting...
+EEPROM Version: 3
+Simple CO2 Monitor. Press any key to display menu
+`
+Now you can enter any key to open the menu. It may take up to few seconds until the device finishes doing what it does and a menu will be displayed:
+`(1) Set LED Tresholds
+(2) Configure WIFI
+(d) Enable display debugging info
+(r) Factory Reset (no prompt!)
+Select Option or (q)uit: `
+
+Enter any option by entering the key and then Enter.
+
+1. Set LED Thresholds - this was a requested feature - to be able to set at which condition the LEDs will light. It is entered as a string of 5 numbers - e.g: `700 1000 1300 1600 1900`
+
+2. Configure Wifi - see below
+
+d. Enable display Debugging info - some debugging info will be printed in the Serial Monitor and on the OLED (if available). This should help debugging if necessary
+
+r. Factory Reset - it will reset the device to it's factory settings and restart it. There is no prompt - so beware!
+
+### Wifi Configuration:
+(1) Set SSID
+(2) Set Password
+(3) Connect
+(4) Set ThingSpeak API Key
+
+1 and 2 - enter SSID and Password of your network one after the other. SSID is case sensitive. Then press 3. to connect to the network. It will validate ssid/pass.
+4. Set ThingSpeak API Key - In the future there could be more options to log data, but as of now - there is only ThingSpeak. This is one of the most popular free platform to collect and chart IoT data. To use it - you need to create an account there.
+Then create a New Channel. E.g. like this:
+
+![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/ts_newchannel.PNG)
+
+And get it's Write API Key from here:
+
+![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/ts_writeAPI.PNG)
+
+When you enter the API Key, the device will try to send one data entry (456 ppm), to verify that everything is fine
+
