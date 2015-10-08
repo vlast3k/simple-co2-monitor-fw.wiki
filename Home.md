@@ -6,6 +6,17 @@ You can download the drivers for:
 * Windows - [https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/CH341SER.zip](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/CH341SER.zip)
 * Mac - [https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/CH341SER.zip](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/CH341SER.zip)
 
-## 2. Firmware upgade
+## 2. Find COM Port
+To find out on which COM Port the device has installed, open Device manager and browse to "Ports".
+![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/devmgr.PNG)
+Note: If you change the USB port, also the COM Port will change
+
+## 3. Firmware upgrade
+During Firmware upgrade, your previous settings and calibration are not overwritten
 To upload a new firmware:
+
 1. Download the XLoader tool from here https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/XLoader.zip
+2. Download the latest firmware from here: https://github.com/vlast3k/simple-co2-monitor-fw/tree/master/fw
+3. Configure the tool like this:
+![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/XLoader.PNG)
+4. Press upload, and in ~15 seconds the new firmware is flashed
