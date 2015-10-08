@@ -10,6 +10,7 @@ You can download the drivers for:
 To find out on which COM Port the device has installed, open Device manager and browse to "Ports".
 
 ![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/devmgr.PNG)
+
 Note: If you change the USB port, also the COM Port will change
 
 ## 3. Firmware upgrade
@@ -21,4 +22,7 @@ To upload a new firmware:
 3. Configure the tool like this:
 
 ![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/XLoader.PNG)
+
 4. Press upload, and in ~15 seconds the new firmware is flashed
+
+## 4. Configuration
