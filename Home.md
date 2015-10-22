@@ -7,11 +7,13 @@ You can download the drivers for:
 * Mac - [https://github.com/vlast3k/simple-co2-monitor-fw/raw/master/files/CH341SER_MAC-1.zip](https://github.com/vlast3k/simple-co2-monitor-fw/raw/master/files/CH341SER_MAC-1.zip)
 
 ## 2. Find COM Port
-To find out on which COM Port the device has installed, open Device manager and browse to "Ports".
+To find out on which COM Port the device has installed, on Windows open Device manager and browse to "Ports".
 
 ![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/devmgr.PNG)
 
 Note: If you change the USB port, also the COM Port will change
+
+For Mac - i will post some pictures soon. Until then - here is some documentation that i found http://stackoverflow.com/questions/12254378/how-to-find-the-serial-port-number-on-mac-os-x
 
 ## 3. Firmware upgrade
 During Firmware upgrade, your previous settings and calibration are not overwritten
