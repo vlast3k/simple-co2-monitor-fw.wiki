@@ -31,6 +31,8 @@ To upload a new firmware:
 The initial version of the CO2Monitor will be configured only via Serial Port (and in the future the Non-Wifi versions as well). As of now - the only way to connect to the device is using some Serial Communication tool.
 This either [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html), or the [Arduino IDE](https://www.arduino.cc/en/Main/Software).
 For both tools - the Baud Rate should be 9600. For Arduino IDE - you can find the Serial Monitor under: Tools -> Serial Monitor.
+![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/a1.png)
+![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/a2.png)
 Once you connect to the device-  it will restart and display the following text
 `Starting...
 EEPROM Version: 3
