@@ -1,5 +1,5 @@
-# What is v.Air - CO2 Monitor
-An affordable CO2 Monitor that focuses on simple visualization and low price. The main goal is to allow a broader set of people to get a chance to measure their Indoor CO2 Levels and adjust their habits towards breathing healthier and cleaner air
+# Why v.Air - CO2 Monitor?
+Because it is an affordable CO2 Monitor that focuses on simple visualization and low price. The main goal is to allow a broader set of people to get a chance to measure their Indoor CO2 Levels and adjust their habits towards breathing healthier and cleaner air
 # Measure
 A cheap, but accurate CO2 Sensor is used with fast response times and long life-time
 # Connect
