@@ -1,3 +1,8 @@
+##### Version 1.4.0
+* Support for http://ubidots.com. use ubik <shortKey-generated-from-profile> and ubiv <variableId>, without the < > to configure. Use the manual from here http://ubidots.com/docs/devices/ESP8266-arduino.html, remember to use the short Keys generated from the profile, as for the long - the Microcontroller may get out of memory.
+* In some cases publishing to Thingspeak, did not succeed from the first time. So now added 6x retries
+* In some cases WiFi module detection failed, which more or less bricked WiFi functionality. Now it works
+ 
 ##### Version 1.3.0
 * Released Chrome Browser application - to allow configuring the device for Win / Mac / Linux via one and the same util. It can be downloaded from here [vAir - CO2 Monitor - Configuration Utility](https://chrome.google.com/webstore/detail/vair-co2-monitor-configur/kiangganloipimjbgolfijhaknkifhcn)
 * Full redesign of menu system to simplify configuration via the Chrome App. Most important commands + examples
