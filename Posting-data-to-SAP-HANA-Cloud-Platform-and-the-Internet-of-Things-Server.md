@@ -9,6 +9,7 @@ And then just enter the relevant data in the configuration panel for HCP IOT and
  ![](https://raw.githubusercontent.com/vlast3k/simple-co2-monitor-fw/master/wiki/hcpiot_config.PNG)
 
 Then you can follow the cool articles on the SAP SCN forums - how to create a nice HTML5 Application to display the data:
-[ESP8266 and HCP Internet Of Things Services (BETA) - Part 1](http://scn.sap.com/community/developer-center/cloud-platform/blog/2015/05/25/esp8266-and-hcp-internet-of-things-services-beta)
-[Connecting an ESP8266 to the SAP HANA Cloud Platform](http://scn.sap.com/community/cloud-platform/blog/2015/08/01/connecting-an-esp8266-to-the-sap-hana-cloud-platform)
-[RaspberryPi on SAP HCP - IoT blog series part 1: Setting-up your RaspberryPi](http://scn.sap.com/community/developer-center/cloud-platform/blog/2014/10/15/raspberrypi-on-sap-hcp-blog-series-part-1-setting-up-your-raspberrypi)
+
+* [ESP8266 and HCP Internet Of Things Services (BETA) - Part 1](http://scn.sap.com/community/developer-center/cloud-platform/blog/2015/05/25/esp8266-and-hcp-internet-of-things-services-beta)
+* [Connecting an ESP8266 to the SAP HANA Cloud Platform](http://scn.sap.com/community/cloud-platform/blog/2015/08/01/connecting-an-esp8266-to-the-sap-hana-cloud-platform)
+* [RaspberryPi on SAP HCP - IoT blog series part 1: Setting-up your RaspberryPi](http://scn.sap.com/community/developer-center/cloud-platform/blog/2014/10/15/raspberrypi-on-sap-hcp-blog-series-part-1-setting-up-your-raspberrypi)
