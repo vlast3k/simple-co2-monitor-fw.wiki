@@ -2,7 +2,7 @@
 
 * The device can be powered by either Micro USB Port.
 * For the initial warm-up - it will display a full color gauge for 15 minutes. This is necessary to get a good starting point
-* After this period has passed it is necessary to expose the device to fresh air in the next few days so that the reference value for fresh air is calculated. (in general if it is left turned on during the night - this is enough)
+* After this period has passed it is necessary to expose the device to fresh air from time to time in the next few days so that the reference value for fresh air is calculated. (in general if it is left turned on during the night - this is enough)
 * In general it is good to leave it on. Once it is switched of - it may take up to 15 minutes for the warm-up phase to complete
 
 ## Driver Installation
