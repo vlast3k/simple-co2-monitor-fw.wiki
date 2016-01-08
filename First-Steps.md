@@ -5,6 +5,13 @@
 * After this period has passed it is necessary to expose the device to fresh air from time to time in the next few days so that the reference value for fresh air is calculated. (in general if it is left turned on during the night - this is enough)
 * In general it is good to leave it on. Once it is switched of - it may take up to 15 minutes for the warm-up phase to complete
 
+## Registration
+I am updating the firmware periodically, and adding new features or improving the accuracy. Also i will be posting some important updates about the device (not more than once per month). To stay in touch it is best to use any of the available communication channels:
+
+* "watch" this wiki page, to get notified about changes
+* Like the Facebook page, where i will post updates as well: [https://www.facebook.com/vairmonitor](https://www.facebook.com/vairmonitor)
+* Follow the twitter account [https://twitter.com/vAirMon](https://twitter.com/vAirMon)
+
 ## Driver Installation
 Drivers are required to connect the CO2Monitor to your computer and either manage it via Serial Port or upgrade its firmware. The device drivers that you may need to install if you do not have them yet are for the USB2Serial chipset CH340G. This is a very popular chipset that can be found in almost any device with usb communication coming from China.
 You can download the drivers for:
