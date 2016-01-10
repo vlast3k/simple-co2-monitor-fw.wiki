@@ -4,10 +4,12 @@ To upload a new firmware:
 
 1. Download the XLoader tool from here https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/XLoader.zip
 2. Download the latest firmware from here: https://github.com/vlast3k/simple-co2-monitor-fw/tree/master/fw, and unzip it
-3. Configure the tool like this:
+3. Configure the tool like this (by adding the correct port):
 
 ![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/XLoader.PNG)
 
+
+***
 
 ##### Version 1.8
 - Added option to adjust LED Brightness, as in some cases it was too dim. 
