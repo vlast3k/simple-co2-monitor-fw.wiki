@@ -11,6 +11,9 @@ To upload a new firmware:
 
 ***
 
+##### Version 1.8.1
+- Fixed an issue, that in total darkness the LEDs went off
+
 ##### Version 1.8
 - Added option to adjust LED Brightness, as in some cases it was too dim. 
 
