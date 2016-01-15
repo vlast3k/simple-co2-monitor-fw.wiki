@@ -17,7 +17,7 @@ Drivers are required to connect the CO2Monitor to your computer and either manag
 You can download the drivers for:
 * Windows - [https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/CH341SER.zip](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/CH341SER.zip)
 * Mac - [https://github.com/vlast3k/simple-co2-monitor-fw/raw/master/files/CH341SER_MAC-1.zip](https://github.com/vlast3k/simple-co2-monitor-fw/raw/master/files/CH341SER_MAC-1.zip)
-** consider also this link for installing on the latest version of the MAC OS: http://kiguino.moos.io/2014/12/31/how-to-use-arduino-nano-mini-pro-with-CH340G-on-mac-osx-yosemite.html
+(consider also this link for installing on the latest version of the MAC OS: http://kiguino.moos.io/2014/12/31/how-to-use-arduino-nano-mini-pro-with-CH340G-on-mac-osx-yosemite.html)
 
 ## Configuration
 You can easily setup the device using the Chrome App, [that can be installed from here](https://chrome.google.com/webstore/detail/vair-co2-monitor-configur/kiangganloipimjbgolfijhaknkifhcn)
