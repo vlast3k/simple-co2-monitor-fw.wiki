@@ -10,8 +10,17 @@ To upload a new firmware:
 
 
 ***
+##### Configuration Utility 3.3
+- Added support for OTA updates
 
-##### Version 1.8.1
+##### Wifi FW Version 1.4.1
+- Fixed an issue when making generic HTTP request - the Accept-Encoding header was send by default and was wrong, which confused some servers like IIS
+- Updated to newer Wifi SDK Version (1.5.1) - for better compatibility with routers and servers
+
+##### Wifi FW Version 1.4
+- Added support to send HTTP request to a generic (e.g.) Local HTTP Server
+
+##### CO2 FW Version 1.8.1
 - Fixed an issue, that in total darkness the LEDs went off
 
 ##### Version 1.8
