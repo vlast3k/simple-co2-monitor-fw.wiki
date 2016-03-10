@@ -1,15 +1,44 @@
 ##### Firmware upgrade
-During Firmware upgrade, your previous settings and calibration are not overwritten
-To upload a new firmware:
+During Firmware upgrade, your previous settings and calibration are not overwritten.
+There are now 3 device types:
+1. Original vAir - CO2 Monitor - the cheaper one that comes with a less accurate sensor (fw ends on _tgs)
+2. NDIR vAir - CO2 Monitor - the newer one that comes with an IR Sensor (fw ends on _ndir)
+3. vThing - CO2 Monitor - the Home-Automation device - the square box with a button and a small green led.
 
+1) and 2) have a part of the FW that is updated with the XLoader tool described below
+The other part of the firmware of all devices is updated over-the-air. Simply connect them to WiFi, and then from the Configuration Utility -> Other Settings - press the button "Update WiFi Firmware". (For 3) this is not yet available, so simply type "otah" (w/o quotes) in the "Send Command" field.
+
+###### Updating FW with XLoader (for vAir - CO2 Monitor)
 1. Download the XLoader tool from here https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/files/XLoader.zip
-2. Download the latest firmware from here: https://github.com/vlast3k/simple-co2-monitor-fw/tree/master/fw, and unzip it
+2. Download the latest firmware from here: https://github.com/vlast3k/simple-co2-monitor-fw/tree/master/fw, and unzip it. Make sure to download the correct file. _tgs - this is for the original and cheaper sensor with the less accurate sensor (TGS4161), _ndir - this is for the more accurate IR-based sensor. Flashing the wrong one will not brick the device - it will simply display wrong values
 3. Configure the tool like this (by adding the correct port):
 
 ![](https://github.com/vlast3k/simple-co2-monitor-fw/blob/master/wiki/XLoader.PNG)
 
 
 ***
+##### 10 March 2016
+Big update for all devices.
+1. Introduced a new version of the device that makes use of an advanced and more accurate IR-based sensor. As a result - the firmware is now split in two as described above
+2. Added support for MQTT
+3. Added support for configurable interval when the data will be sent to the server
+
+##### vAir FW Version 1.9.3
+Mostly a maintenance release. Code base for both Original and NDIR versions have been brought together. Not required to update to it
+
+##### WiFi FW Version 1.9
+1. Added support for MQTT and fixed some issues with using it on the vAir devices from the previous 1.8 version
+2. (vThing CO2 Monitor) - Green LED shuts off after 10 seconds
+3. (vThing CO2 Monitor) - settings for Update Interval and Update Threshold are now stored to flash
+4. Lots of maintenance improvements so that the same code base is used for all the different device types
+
+##### vThings Configuration Utility
+1. Fixed communication issues with the devices
+2. Added support for MQTT
+3. Small cosmetic fixes (much more are necessary, and time will come also for them)
+
+***
+Older updates
 ##### Configuration Utility 3.3
 - Added support for OTA updates
 
