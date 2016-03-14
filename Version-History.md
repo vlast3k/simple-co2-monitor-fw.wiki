@@ -1,6 +1,7 @@
 ##### Firmware upgrade
 During Firmware upgrade, your previous settings and calibration are not overwritten.
 There are now 3 device types:
+
 1. Original vAir - CO2 Monitor - the cheaper one that comes with a less accurate sensor (fw ends on _tgs)
 2. NDIR vAir - CO2 Monitor - the newer one that comes with an IR Sensor (fw ends on _ndir)
 3. vThing - CO2 Monitor - the Home-Automation device - the square box with a button and a small green led.
