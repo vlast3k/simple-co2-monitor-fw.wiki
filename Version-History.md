@@ -18,8 +18,15 @@ The other part of the firmware of all devices is updated over-the-air. Simply co
 
 
 ***
+##### 18 March 2016
+vAir FW Version - Version 1.10
+
+1. Fix problem with "no ts config", now in case there is no configuration it will display "No Cfg", if there is any problem (no wifi, bad cfg it will display "No Wifi", for now)
+2. Also in case initially when setting the device up, for some reason it did not recognize that wifi is there, but afterwards Testing the configuration succeeds - it will store this setting (this led to the problem that nothing was sent in some cases)
+
 ##### 10 March 2016
 Big update for all devices.
+
 1. Introduced a new version of the device that makes use of an advanced and more accurate IR-based sensor. As a result - the firmware is now split in two as described above
 2. Added support for MQTT
 3. Added support for configurable interval when the data will be sent to the server
