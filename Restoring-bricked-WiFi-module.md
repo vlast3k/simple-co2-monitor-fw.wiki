@@ -18,8 +18,11 @@ This is the pin
 
 And this is what i mean to connect it to the shielding
 ![](https://cloud.githubusercontent.com/assets/492455/24584546/95bb2aa6-1779-11e7-9425-4bfb29e266f3.png)
+
 7. While still holding the pin connected to the shielding - now connect the USB cable to the computer. In 2-3 seconds the ESP8266 module will switch to Flash mode (with no indication on LEDs / Display, etc
+
 8. Now run the command from the command prompt you prepared. It will try to connect to the ESP via the Atmega mcu as proxy. It may fail a couple of times, but eventually it will latch and the flashing will start. In this mode the flashing is 10x slower than usually so it may take a couple of minutes. See below how it looks like like. You see how the first few times it did not connect and then it started. Once it starts, you can stop connecting the pin to the shielding. If it doesn't connect and start the flashing process, then disconnect the USB cable, short the pin again, connect the USB cable, wait 3-4 seconds, execute the command again 
+
 9. Once it is done, using XLoader flash again the latest firmware for the vair monitor as described here:
 https://github.com/vlast3k/simple-co2-monitor-fw/wiki/Version-History
 
