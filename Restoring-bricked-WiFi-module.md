@@ -15,7 +15,6 @@ replacing COM1 with the com port where the device is connected, and latest.bin, 
 6. Open the case and using some conductive needle, hairpin, jumper wire, connect the GPIO0 pin to the shielding
 This is the pin
 ![](https://cloud.githubusercontent.com/assets/492455/24584531/6d5c52ba-1779-11e7-9c13-ef161e82eae5.png)
-
 And this is what i mean to connect it to the shielding
 ![](https://cloud.githubusercontent.com/assets/492455/24584546/95bb2aa6-1779-11e7-9425-4bfb29e266f3.png)
 
