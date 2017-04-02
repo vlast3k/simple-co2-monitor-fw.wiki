@@ -3,9 +3,10 @@ If the WiFi module was bricked during update, it is possible to fix it.
 What needs to be done is
 
 1. Flash using XLoader the sketch https://github.com/vlast3k/simple-co2-monitor-fw/raw/master/fw/ATMega328_2_ESP8266_FlashProxy.ino.hex
+(for more details on flashing, here: https://github.com/vlast3k/simple-co2-monitor-fw/wiki/Version-History)
 2. Leave the micro usb connected, but disconnect the usb from the computer
 3. Download the latest vESPrino firmware from here:
-http://anker-bg.com/vlast3k/vthing_co2/latest.bin
+http://anker-bg.com/vlast3k/vair/latest.bin
 4. Download the flashing tool for your OS from here
 https://github.com/igrr/esptool-ck/releases/tag/0.4.9
 5. on a command prompt/terminal prepare but do not run the following command
@@ -18,7 +19,9 @@ This is the pin
 And this is what i mean to connect it to the shielding
 ![](https://cloud.githubusercontent.com/assets/492455/24584546/95bb2aa6-1779-11e7-9425-4bfb29e266f3.png)
 7. While still holding the pin connected to the shielding - now connect the USB cable to the computer. In 2-3 seconds the ESP8266 module will switch to Flash mode (with no indication on LEDs / Display, etc
-8. Now run the command from the command prompt you prepared. It will try to connect to the ESP via the Atmega mcu as proxy. It may fail a couple of times, but eventually it will latch and the flashing will start. In this mode the flashing is 10x slower than usually so it may take a couple of minutes. Here is how the output looks like. You see how the first few times it did not connect and then it started. Once it starts, you can stop connecting the pin to the shielding. If it doesn't connect and start the flashing process, then disconnect the USB cable, short the pin again, connect the USB cable, wait 3-4 seconds, execute the command again/
+8. Now run the command from the command prompt you prepared. It will try to connect to the ESP via the Atmega mcu as proxy. It may fail a couple of times, but eventually it will latch and the flashing will start. In this mode the flashing is 10x slower than usually so it may take a couple of minutes. See below how it looks like like. You see how the first few times it did not connect and then it started. Once it starts, you can stop connecting the pin to the shielding. If it doesn't connect and start the flashing process, then disconnect the USB cable, short the pin again, connect the USB cable, wait 3-4 seconds, execute the command again 
+9. Once it is done, using XLoader flash again the latest firmware for the vair monitor as described here:
+https://github.com/vlast3k/simple-co2-monitor-fw/wiki/Version-History
 
 ```
 C:\develop\arduino\vThingCO2>"C:\Users\vladi\.platformio\packages\tool-esptool\
